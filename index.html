@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Agrinho da Isadora — Sustentabilidade</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Agrinho da Isadora</h1>
+      <nav class="main-nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#imagens">Imagens</a>
+        <a href="#dicas">Dicas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button id="themeToggle" aria-label="Alternar tema">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero container">
+      <div class="hero-text">
+        <h2>Pequenas ações. Grande impacto.</h2>
+        <p>Este site celebra práticas sustentáveis para crianças e famílias — ideias fáceis, imagens inspiradoras e dicas para cuidar do planeta.</p>
+        <a class="cta" href="#dicas">Ver dicas</a>
+      </div>
+      <div class="hero-images" id="imagens">
+        <img src="images/image1.jpg" alt="Imagem 1 sobre sustentabilidade" class="clickable" id="img1">
+        <img src="images/image2.jpg" alt="Imagem 2 sobre sustentabilidade" class="clickable" id="img2">
+      </div>
+    </section>
+
+    <section id="sobre" class="container sobre">
+      <h3>Sobre</h3>
+      <p>O Agrinho da Isadora é um espaço para aprender sobre sustentabilidade com atividades simples para o dia a dia: hortas pequenas, economia de água e reciclagem criativa.</p>
+      <ul class="stats">
+        <li><strong id="co2">0</strong> kg CO₂ poupados</li>
+        <li><strong id="water">0</strong> L de água economizados</li>
+        <li><strong id="trees">0</strong> árvores plantadas</li>
+      </ul>
+    </section>
+
+    <section id="dicas" class="container dicas">
+      <h3>Dicas fáceis</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Plante uma erva</h4>
+          <p>Use um pote reciclado para plantar manjericão ou salsa na janela da cozinha.</p>
+        </article>
+        <article class="card">
+          <h4>Economize água</h4>
+          <p>Feche a torneira enquanto escova os dentes e reutilize água da chuva para regar plantas.</p>
+        </article>
+        <article class="card">
+          <h4>Recicle criativamente</h4>
+          <p>Transforme caixas e garrafas em brinquedos ou vasos — diversão e menos lixo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="container contato">
+      <h3>Contato</h3>
+      <p>Quer colaborar ou enviar suas fotos? Mande um e-mail para <a href="mailto:isadora@exemplo.com">isadora@exemplo.com</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Agrinho da Isadora — Feito com carinho pela equipe.</p>
+    </div>
+  </footer>
+
+  <!-- Modal para visualizar imagens -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <button class="modal-close" id="modalClose" aria-label="Fechar">✕</button>
+    <img id="modalImg" alt="Visualização da imagem">
+    <p id="modalCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
